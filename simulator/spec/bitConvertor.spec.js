@@ -1,14 +1,11 @@
 /**
- * @jest-environment jsdom
+ * @vitest-environment jsdom
  */
 
-import CodeMirror from 'codemirror';
 import { setup } from '../src/setup';
 import { bitConverterDialog, setBaseValues, setupBitConvertor } from '../src/utils';
 
-jest.mock('codemirror');
 describe('data dir working', () => {
-    CodeMirror.fromTextArea.mockReturnValueOnce({ setValue: (text) => {} });
     setup();
 
     // Open BitConvertor Dialog
